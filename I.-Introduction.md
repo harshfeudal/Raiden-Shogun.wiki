@@ -25,7 +25,7 @@ For any help, you can join my Discord server [here](https://discord.gg/BAk2CXpRA
 - [x] CMake support for Visual Studio Code
 - [x] `premake5.lua` for better Visual Studio setup
 
-### 🤝 Contribution and Pull Request
+### 3. 🤝 Contribution and Pull Request
 I'd probably be glad to see if you have anything new to help and support me. To do that, please make one and before you do that, just make sure you've tested the code by using your bot. I won't bite you if you do it wrong, but just make sure that you have to test it clearly before I merge it.
 
 
