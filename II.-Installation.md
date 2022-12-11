@@ -22,9 +22,15 @@ This project was made using Visual Studio, so basically you cannot see my `.sln`
  ```
  6. Build, run, and enjoy!
 
- **Note:** Please add your token after you encrypt it into `Base64`. For encryption, you can use online Base64 converter or use my [library](https://github.com/Harshfeudal-Projects/Raiden-Shogun/blob/main/include/harshfeudal/base64.h)!
+ **Note:** Please add your token after you encrypt it into `Base64`. For encryption, you can use an online Base64 converter or use my [library](https://github.com/Harshfeudal-Projects/Raiden-Shogun/blob/main/include/harshfeudal/base64.h)!
 
- ### 2. 📜 Some notes
+### 2. 📚 Libraries and version
+These are the libraries that we're using in this project:
+- [Dpp](https://github.com/brainboxdotcc/DPP) - version `10.0.22` (BETA)
+- [Spdlog](https://github.com/gabime/spdlog) - version `1.11.0` (latest)
+- [Base64](https://gist.github.com/tomykaira/f0fd86b6c73063283afe550bc5d77594)
+
+ ### 3. 📜 Some notes
  This project only supports:
  - Microsoft Windows 10 `x64`
  - Visual Studio platform `x64`
