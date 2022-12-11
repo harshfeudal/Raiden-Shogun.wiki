@@ -1,6 +1,6 @@
 This project was made using Visual Studio, so basically you cannot see my `.sln` files because I have ignored it. To use this project, you should generate it by using [Premake](https://premake.github.io/).
 
-### Generating
+### 1. 💻 Generating
  So basically, I have written `premake5.lua` for generating it. Here are these steps:
  1. Download `premake5.exe` from [their website](https://premake.github.io/)
  2. Open the folder where you downloaded this project onto, put the `premake5.exe` file into this project (Insert the file to the directory where `Raiden Shogun.rc` is located)
@@ -24,7 +24,7 @@ This project was made using Visual Studio, so basically you cannot see my `.sln`
 
  **Note:** Please add your token after you encrypt it into `Base64`. For encryption, you can use online Base64 converter or use my [library](https://github.com/Harshfeudal-Projects/Raiden-Shogun/blob/main/include/harshfeudal/base64.h)!
 
- ### 📜 Some notes
+ ### 2. 📜 Some notes
  This project only supports:
  - Microsoft Windows 10 `x64`
  - Visual Studio platform `x64`
