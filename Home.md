@@ -21,6 +21,10 @@ This Raiden Shogun is a free, open-source project using Discord C++ API library,
 
 For any help, you can join my Discord server [here](https://discord.gg/BAk2CXpRAT). About contacting library issues, please enter [D++ server](https://discord.gg/dpp) to contact [@Brain](https://discord.com/users/189759562910400512).
 
+### 💎 Build support
+- [x] CMake support for Visual Studio Code
+- [x] `premake5.lua` for better Visual Studio setup
+
 ### :sparkling_heart: Special thanks
   - My bot avatar artist (Please contact me if you're the owner of that avatar so that I can link your resource).
   - Genshin Impact game for the character name (Raiden Shogun)
