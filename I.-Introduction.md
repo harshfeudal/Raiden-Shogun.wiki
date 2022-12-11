@@ -25,7 +25,11 @@ For any help, you can join my Discord server [here](https://discord.gg/BAk2CXpRA
 - [x] CMake support for Visual Studio Code
 - [x] `premake5.lua` for better Visual Studio setup
 
-### 3. 💖 Special thanks
+### 🤝 Contribution and Pull Request
+I'd probably be glad to see if you have anything new to help and support me. To do that, please make one and before you do that, just make sure you've tested the code by using your bot. I won't bite you if you do it wrong, but just make sure that you have to test it clearly before I merge it.
+
+
+### 4. 💖 Special thanks
   - My bot avatar artist (Please contact me if you're the owner of that avatar so that I can link your resource).
   - Genshin Impact game for the character name (Raiden Shogun)
   - My companions on the D++ Discord server!
