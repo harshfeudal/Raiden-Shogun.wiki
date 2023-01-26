@@ -2,11 +2,11 @@
 
 ##### a. Information commands
 
-| No. |  Command name  |    Description           |  Bug  |  API Status  |
-| --- | -------------- | ------------------------ | ----- | ------------ |
-| 1   | `/ping`        | Check bot latency        | No    | On           |
-| 2   | `/infouser`    | Show mentioned user info | Yes   | On           |
-| 3   | `/about`       | -                        | -     | Off          |
+| No. |  Command name  |    Description           | Bug  |  API Status  |
+| --- | -------------- | ------------------------ | ---- | ------------ |
+| 1   | `/ping`        | Check bot latency        | -    | On           |
+| 2   | `/infouser`    | Show mentioned user info | Yes  | On           |
+| 3   | `/about`       | -                        | -    | Off          |
 
 ##### b. Moderation commands
 
