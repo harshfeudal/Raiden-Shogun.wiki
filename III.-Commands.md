@@ -2,11 +2,11 @@
 
 #### a. Information commands
 
-| No. |  Command name  |    Description           | Bug  |  API Status  |
-| --- | -------------- | ------------------------ | ---- | ------------ |
-| 1   | `/ping`        | Check bot latency        | -    | On           |
-| 2   | `/infouser`    | Show mentioned user info | Yes  | On           |
-| 3   | `/about`       | -                        | -    | Off          |
+| No. |  Command name    |    Description           | Bug  |  API Status  |
+| --- | ---------------- | ------------------------ | ---- | ------------ |
+| 1   | [`/ping`]        | Check bot latency        | -    | On           |
+| 2   | [`/infouser`]    | Show mentioned user info | Yes  | On           |
+| 3   | [`/about`]       | -                        | -    | Off          |
 
 #### b. Moderation commands
 
@@ -25,3 +25,4 @@
 | 11  | `/nick`        | Change member nickname or reset to their original username | -    | On           |
 
 ## 2. Command usage
+##### [/ping]()
