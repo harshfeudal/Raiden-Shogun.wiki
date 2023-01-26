@@ -4,7 +4,7 @@
 
 | No. |  Command name      |    Description           | Bug  |  API Status  |
 | --- | ------------------ | ------------------------ | ---- | ------------ |
-| 1   | [`/ping`]()        | Check bot latency        | -    | On           |
+| 1   | [`/ping`](https://github.com/Harshfeudal-Projects/Raiden-Shogun/wiki/III.-Commands#ping)        | Check bot latency        | -    | On           |
 | 2   | [`/infouser`]()    | Show mentioned user info | Yes  | On           |
 | 3   | [`/about`]()       | -                        | -    | Off          |
 
