@@ -25,4 +25,4 @@
 | 11  | `/nick`        | Change member nickname or reset to their original username | -    | On           |
 
 ## 2. Command usage
-##### [/ping]()
+##### [`/ping`]()
