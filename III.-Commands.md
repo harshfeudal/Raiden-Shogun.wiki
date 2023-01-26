@@ -26,3 +26,5 @@
 
 ## 2. Command usage
 ##### `/ping`
+##### `/ping`
+##### `/ping`
