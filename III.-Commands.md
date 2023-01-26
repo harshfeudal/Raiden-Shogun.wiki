@@ -1,6 +1,6 @@
-### 1. Command list
+## 1. Command list
 
-##### a. Information commands
+#### a. Information commands
 
 | No. |  Command name  |    Description           | Bug  |  API Status  |
 | --- | -------------- | ------------------------ | ---- | ------------ |
@@ -8,7 +8,7 @@
 | 2   | `/infouser`    | Show mentioned user info | Yes  | On           |
 | 3   | `/about`       | -                        | -    | Off          |
 
-##### b. Moderation commands
+#### b. Moderation commands
 
 | No. |  Command name  |    Description                                             | Bug  |  API Status  |
 | --- | -------------- | ---------------------------------------------------------- | ---- | ------------ |
@@ -23,3 +23,5 @@
 | 9   | `/mute`        | Mute a user in the voice call                              | Yes  | On           |
 | 10  | `/unmute`      | Unmute a user in the voice call                            | Yes  | On           |
 | 11  | `/nick`        | Change member nickname or reset to their original username | -    | On           |
+
+## 2. Command usage
